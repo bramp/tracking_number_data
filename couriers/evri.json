@@ -1,0 +1,30 @@
+{
+  "name": "Evri",
+  "courier_code": "evri",
+  "tracking_numbers": [
+    {
+      "name": "Evri (16)",
+      "id": "evri_16",
+      "regex": [
+        "\\s*H\\s*0\\s*(?<SerialNumber>[0-9]\\s*(?:[A-Z0-9]\\s*){2}[A-Z]\\s*(?:[0-9]\\s*){10})\\s*"
+      ],
+      "tracking_url": "https://www.evri.com/track/parcel/%s/details",
+      "validation": {},
+      "test_numbers": {
+        "valid": [
+          "H00RVA0538924343",
+          "H01ZUA0013877550",
+          "H03TCA0000000118",
+          "H04G0C0005637761",
+          "H03T CA00 0000 0118"
+        ],
+        "invalid": [
+          "H00RVA053892434",
+          "H10RVA0538924343",
+          "A00RVA0538924343",
+          "H001230538924343"
+        ]
+      }
+    }
+  ]
+}
