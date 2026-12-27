@@ -340,6 +340,26 @@
           "09980000020033D"
         ]
       }
+    },
+    {
+      "name": "DPD (14 numeric)",
+      "id": "dpd_14_numeric",
+      "description": "14-digit DPD parcel number without trailing check character",
+      "regex": "\\s*\\b(?<SerialNumber>(?:[0-9]\\s*){14})\\b",
+      "validation": {},
+      "tracking_url": "https://www.dpd.co.uk/service/tracking?parcel=%s",
+      "test_numbers": {
+        "valid": [
+          "15504366056765",
+          "1550 1564 734 866",
+          "15970123456789"
+        ],
+        "invalid": [
+          "1550436605676",
+          "155043660567659",
+          "A15504366056765"
+        ]
+      }
     }
   ]
 }
